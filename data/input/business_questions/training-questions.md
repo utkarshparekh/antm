@@ -17,7 +17,7 @@ Use the **Observations** block below as the answer key reference: the `question`
   "question": "Store #5's operations team noticed inventory shortages from one warehouse in November 2022. Despite overall revenue growth, investigate which warehouse experienced an inventory shortage that affected Store #5, and identify which product category was most impacted by this shortage. What was the revenue change in dollars for Store #5 in this specific warehouse-category combination from October to November 2022?",
   "warehouse_sk": 3,
   "category": "Jewelry",
-  "revenue_impact": -32798.3
+  "revenue_impact": -32798.30
 }
 ```
 
@@ -85,7 +85,7 @@ Use the **Observations** block below as the answer key reference: the `question`
 ```json
 {
   "question": "How much did our net profit increase from 2021 to 2022?",
-  "profit_increase": 7934200.86,
+  "profit_increase": 7934200.859999992,
   "difficulty": 1
 }
 ```

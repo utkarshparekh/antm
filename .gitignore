@@ -1,1 +1,50 @@
 dataset/
+
+# Research folder (experimental/analysis code)
+research/
+
+# Environment variables and secrets
+.env
+.env.local
+*.key
+*.pem
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (large)
+*.parquet
+*.duckdb
+*.db
+data/db/
+data/antm/
+
+# Output files (generated)
+data/output/
+final_submission.csv
